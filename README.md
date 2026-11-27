@@ -26,15 +26,24 @@ I enjoy taking ideas from concept to implementation, solving technical problems,
 
 ## Technologies
 
-**Languages:** Python · JavaScript · Dart · Luau
+### Languages
 
-**Frameworks & Tools:** Flutter · Roblox Studio · VS Code
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Luau](https://img.shields.io/badge/Luau-00A2FF?style=for-the-badge&logo=robloxstudio&logoColor=white)
+
+### Frameworks & Tools
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Roblox Studio](https://img.shields.io/badge/Roblox_Studio-000000?style=for-the-badge&logo=robloxstudio&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
 
 ## Projects
 
-*Project showcases coming soon.*
+Project showcases are being prepared. Stay tuned!
 
 ---
 
