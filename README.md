@@ -1,16 +1,43 @@
-## Hi there 👋
+# Samir Israr
 
-<!--
-**Samir-Israr/Samir-Israr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Developer | Application Development | Backend Engineering
 
-Here are some ideas to get you started:
+I'm a developer interested in building software applications, backend systems, and interactive experiences.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy taking ideas from concept to implementation, solving technical problems, and continuously expanding my development skills.
+
+---
+
+## About Me
+
+- Currently pursuing A-Levels.
+- Interested in software engineering and backend development.
+- Experience developing independent software projects.
+- Experience building gameplay and backend systems using Luau.
+- Exploring application development with Flutter and Dart.
+
+## Technical Interests
+
+- Software Development
+- Backend Engineering
+- Application Development
+- Game Development
+- Problem Solving
+
+## Technologies
+
+**Languages:** Python · JavaScript · Dart · Luau
+
+**Frameworks & Tools:** Flutter · Roblox Studio · VS Code
+
+---
+
+## Projects
+
+*Project showcases coming soon.*
+
+---
+
+## Contact
+
+GitHub: [@Samir-Israr](https://github.com/Samir-Israr)
