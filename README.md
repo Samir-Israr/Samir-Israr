@@ -43,7 +43,18 @@ I enjoy taking ideas from concept to implementation, solving technical problems,
 
 ## Projects
 
-Project showcases are being prepared. Stay tuned!
+### 🎮 Whisper | Social Deduction Party Game
+
+A mobile social deduction game built with Flutter and Dart, centred around deception, communication and strategy.
+
+- Developed a custom dark-themed mobile interface.
+- Built a gameplay flow featuring role reveals, discussion, voting and match results.
+- Includes configurable game settings and multiple gameplay options.
+- Built using Flutter, Dart and SharedPreferences.
+
+**Repository:** [Whisper](https://github.com/Samir-Israr/whisper)
+
+**Technologies:** Flutter · Dart · SharedPreferences
 
 ---
 
